@@ -1,0 +1,21 @@
+{
+    "name": "mycli",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "main": "bin/index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "bin": {
+        "mycli": "./bin/index.js"
+    },
+    "dependencies": {
+        "boxen": "^8.0.1",
+        "chalk": "^5.6.2",
+        "figlet": "^1.9.3",
+        "yargs": "^18.0.0"
+    }
+}
