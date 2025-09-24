@@ -2,11 +2,11 @@
 
 A demonstaration application on building CLI tools using  javascript, managed by NPM
 
-![Sample Output](image.png)
+![Sample Output](./images/image.png)
 
-![Title Screen](image-1.png)
+![Title Screen](./images/image-1.png)
 
-![Help Menu](image-2.png)
+![Help Menu](./images/image-2.png)
 
 # Installation
 
